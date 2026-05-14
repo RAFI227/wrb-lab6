@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta charset="UTF-8"><title>Книги</title></head>
+<body>
+    <h2>📚 Поиск книги</h2>
+    <form action="process.php" method="POST">
+        <input type="hidden" name="action" value="search">
+ 
+        <label>Название: <input type="text" name="query" required></label><br><br>
+ 
+        <button type="submit">🔍 Найти</button>
+    </form>
+ 
+    <hr>
+ 
+    <h2>➕ Добавить книгу</h2>
+    <form action="process.php" method="POST">
+        <input type="hidden" name="action" value="add">
+ 
+        <label>ID: <input type="number" name="id" min="1" required></label><br><br>
+ 
+        <label>Название: <input type="text" name="title" required></label><br><br>
+ 
+        <label>Автор: <input type="text" name="author" required></label><br><br>
+ 
+        <label>Год:
+            <select name="year" required>
+                <option value="">--</option>
+                <option value="1949">1949</option>
+                <option value="1925">1925</option>
+                <option value="1960">1960</option>
+                <option value="2000">2000</option>
+                <option value="2010">2010</option>
+                <option value="2023">2023</option>
+            </select>
+        </label><br><br>
+ 
+        <label><input type="checkbox" name="available" value="1"> В наличии</label><br><br>
+ 
+        <label>Формат:
+            <input type="radio" name="format" value="print" checked> Бумажная
+            <input type="radio" name="format" value="ebook"> Электронная
+        </label><br><br>
+ 
+        <button type="submit">📥 Добавить</button>
+    </form>
+</body>
+</html>
+
